@@ -1,0 +1,6 @@
+1. Extraia o ZIP.
+2. Crie um repositorio publico no GitHub.
+3. Envie os arquivos e pastas extraidos diretamente para a raiz do repositorio, sem enviar o ZIP.
+4. Confirme o commit.
+5. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+6. Abra o endereco exibido pelo GitHub Pages quando a publicacao terminar.
