@@ -117,7 +117,7 @@ videos.forEach(v => v.addEventListener('play', () => videos.forEach(o => { if (o
 
 /* ---------- Botão "Topo" ---------- */
 const back = document.querySelector('.back-to-start');
-function updateBack() { back.classList.toggle('is-hidden', scrollY < 500); }
+function updateBack() { back.classList.toggle('is-hidden', scrollY < 400); }
 addEventListener('scroll', updateBack, { passive: true }); updateBack();
 
 /* ---------- Entrada suave dos blocos ao rolar ---------- */
@@ -129,3 +129,11 @@ if ('IntersectionObserver' in window && !calmo) {
   }, { threshold: .08, rootMargin: '0px 0px -40px 0px' });
   alvos.forEach(el => obs.observe(el));
 }
+
+/* ---------- Voltar ao topo: sobe até o começo e coloca o foco no início ---------- */
+document.querySelectorAll('[data-topo]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  scrollTo({ top: 0, behavior: calmo ? 'auto' : 'smooth' });
+  history.replaceState(null, '', location.pathname);
+  document.querySelector('.brand').focus({ preventScroll: true });
+}));
