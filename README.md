@@ -24,3 +24,15 @@ Toda parte termina com "Próximo assunto" e "Voltar ao guia de assuntos". No cel
 - O mapa usa uma busca pelo endereço informado. Confira o marcador com o proprietário.
 - Não há preços, reservas online nem avaliações no site. Tudo é combinado pelo WhatsApp.
 - Os originais das fotos e vídeos foram mantidos. `campinho-espaco-verde.webp` e `capa-video-*.jpg` são versões leves feitas para o site.
+
+## Logo (aquarela)
+
+Arquivos em `assets/`:
+
+- `logo-aquarela.png` / `logo-aquarela.webp`: logo completa (desenho + nome), fundo transparente. Usada na seção de contato.
+- `logo-aquarela-horizontal.png`: versão deitada, para cabeçalhos, cartões e redes sociais.
+- `logo-aquarela-icone.png` / `logo-icone.webp`: só o desenho. Usado no topo e no rodapé do site.
+- `favicon-aquarela.png` e `apple-touch-icon.png`: ícone da aba do navegador e do celular.
+- `og-chacara.jpg`: imagem que aparece quando o link do site é compartilhado (WhatsApp, Facebook).
+
+A logo antiga (`logo-display.webp`, `image(20261129-215106).png`) foi mantida na pasta.
